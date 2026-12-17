@@ -59,7 +59,14 @@ You can also add the package to your project from NPM, e.g. `npm install --save 
 
 ## API basics
 
-The basic features of `html-midi-player` are explained below. Wherever both HTML and JavaScript examples are given, they are equivalent. In the JavaScript examples, `player` and `visualizer` refer to the corresponding custom element objects, which can be obtained using standard DOM methods like `document.getElementById('#myPlayer')` or `document.querySelectorAll('midi-player')`, for example.
+The HTML and JavaScript examples below are equivalent. The JavaScript examples use the `player` and `visualizer` elements from the markup above:
+
+```javascript
+const player = document.querySelector('midi-player');
+const visualizer = document.getElementById('myVisualizer');
+```
+
+Run this after the elements are in the document.
 
 See also the API reference for both elements:
 [`midi-player`](https://github.com/cifkao/html-midi-player/blob/master/doc/midi-player.md#midi-player),
